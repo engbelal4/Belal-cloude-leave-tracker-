@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>رصيد إجازاتي 2027</title>
+<meta name="claude:search" content="تطبيق عربي لمتابعة رصيد الإجازات السنوي لعام 2027. يسجل المستخدم إجازاته ويرى الأرصدة والعطلات الرسمية المصرية وساعة حية.">
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;500;700&family=Reem+Kufi:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#eef3f2;--card:#fff;--ink:#12302f;--mute:#57706e;--line:#d3dfdd;--teal:#0f6e6a;--teal2:#0b4a63;--red:#c0392f;--gold:#d99a1e;box-sizing:border-box;padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0d1b1d;--card:#15292b;--ink:#e6f1ef;--mute:#98b3b0;--line:#294446;--teal:#3cbcb1;--red:#f0776b;--gold:#efb944}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0d1b1d;--card:#15292b;--ink:#e6f1ef;--mute:#98b3b0;--line:#294446;--teal:#3cbcb1;--red:#f0776b;--gold:#efb944}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0)}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 15px/1.7 'Readex Pro',Tahoma,sans-serif}
+main{max-width:880px;margin:auto;padding:14px;display:grid;gap:14px}
+h1,h2{font-family:'Reem Kufi',Tahoma,sans-serif;margin:0}h1{font-size:1.5rem}h2{font-size:1.15rem;margin-bottom:8px}
+header{display:flex;justify-content:space-between;align-items:center}
+.leaf{background:linear-gradient(135deg,#0f6e6a,#0b3f5c);color:#fff;border-radius:6px 6px 22px 22px;border-top:12px solid #c0392f;padding:18px;text-align:center}
+#clock{font-size:2.8rem;font-weight:700;font-variant-numeric:tabular-nums;direction:ltr}
+.next{margin-top:12px;border-top:2px dashed #ffffff66;padding-top:10px}#count{font-size:1.3rem;font-weight:500;color:#ffd77a}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;min-width:0}
+.bal{border-top:5px solid var(--c)}.bal b{font-size:2rem;color:var(--c);display:block;line-height:1.3}
+.bar{height:8px;background:var(--line);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:var(--c)}
+.low{outline:2px solid var(--red)}.warn{color:var(--red);font-weight:500}
+small{color:var(--mute);font-size:.8rem}
+label{display:block;font-size:.85rem;margin-top:8px}
+input,select,textarea{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px}
+.bal input{padding:2px 6px;width:70px}
+button{font:500 .9rem 'Readex Pro',Tahoma,sans-serif;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:7px 14px;cursor:pointer}
+.main{background:linear-gradient(90deg,#0f6e6a,#0b4a63);color:#fff;border:0;margin-top:12px}
+.item{border-bottom:1px solid var(--line);padding:8px 0;overflow-wrap:anywhere}
+.hol{display:grid;grid-template-columns:auto 1fr 150px;gap:8px;align-items:center;margin-top:6px}.hol input[type=checkbox]{width:auto}
+summary{cursor:pointer;font-weight:500}
+[hidden]{display:none!important}main{padding-bottom:90px}
+nav{position:fixed;bottom:0;inset-inline:0;z-index:5;display:flex;justify-content:center;background:var(--card);border-top:1px solid var(--line);padding:4px 4px calc(4px + env(safe-area-inset-bottom,0px))}
+nav a{flex:1;max-width:150px;text-align:center;text-decoration:none;color:var(--mute);font-size:.75rem;border-radius:10px;padding:4px 0}nav a span{display:block;font-size:1.3rem}nav a[aria-current]{background:var(--bg);color:var(--teal);font-weight:700}
+@media print{nav{display:none}#rsec{display:block!important}}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-top:8px;text-align:center}.cal button{padding:6px 0}.cal .we{background:var(--line)}.cal .lv{background:#1f8a5b;color:#fff}.cal .hd{background:#b7362c;color:#fff}.hol button{grid-column:2/-1}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.8rem}td,th{border:1px solid var(--line);padding:4px 6px;text-align:start}h3{font-size:.95rem;margin:12px 0 4px}
+@media print{:root{--bg:#fff!important;--card:#fff!important;--ink:#000!important;--line:#999!important}main{display:block}main>:not(#rsec),#rsec .np{display:none!important}#rsec{border:0}}
+</style>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0f6e6a">
+<link rel="apple-touch-icon" href="icon-192.png">
+</head>
+<body>
+<main>
+<header><h1>🗓️ رصيد إجازاتي 2027</h1><small id="sync" role="status">محفوظ على هذا الجهاز</small><button id="theme" aria-label="تبديل الوضع الليلي">🌓</button></header>
+<section class="leaf">
+ <div id="greg"></div><div id="clock"></div><div id="hijri"></div>
+ <div class="next"><div id="hname"></div><div id="count"></div></div>
+</section>
+<section><h2>الأرصدة</h2><div class="grid" id="cards"></div><small>اكتب الرصيد الافتتاحي وحد التنبيه في كل بطاقة. المرضية 3 أيام لكل ربع ولا تُرحَّل.</small></section>
+<section class="grid" id="stats"></section>
+<section class="box"><h2>تقويم 2027</h2><select id="calm" aria-label="الشهر"></select><div id="cal" class="cal"></div><small>🟩 إجازة، 🟥 عطلة رسمية، الرمادي جمعة وسبت، • مأمورية أو إضافي أو تصريح. اضغط على يوم لمعرفة تفاصيله.</small><p id="dayinfo"></p></section>
+<section class="box">
+ <h2 id="ftitle">تسجيل إجازة</h2>
+ <form id="f" novalidate>
+  <label>النوع<select id="type"></select></label>
+  <label>تاريخ البداية<input type="date" id="start" min="2027-01-01" max="2027-12-31"></label>
+  <label>طريقة الإدخال<select id="mode"><option value="days">بعدد أيام العمل</option><option value="end">بتاريخ النهاية</option></select></label>
+  <label id="ld">عدد أيام العمل<input type="number" id="num" min="1" step="1" value="1"></label>
+  <label id="le" hidden>تاريخ النهاية<input type="date" id="end" min="2027-01-01" max="2027-12-31"></label>
+  <label>ملاحظات / الأسباب (إجباري)<textarea id="note" rows="2"></textarea></label>
+  <p id="preview"></p><p id="msg" class="warn" role="alert"></p>
+  <button class="main">حفظ الإجازة</button> <button type="button" id="cancel" hidden>إلغاء التعديل</button>
+ </form>
+</section>
+<section class="box"><h2>الإجازات المسجلة</h2><div id="list"></div></section>
+<section class="box">
+ <h2 id="xtitle">المأموريات والإضافي والتصاريح</h2>
+ <form id="xf" novalidate><label>النوع<select id="xk"></select></label><div id="xfields"></div><p id="xmsg" class="warn" role="alert"></p><button class="main">حفظ السجل</button> <button type="button" id="xcancel" hidden>إلغاء التعديل</button></form>
+ <div id="xlist"></div>
+</section>
+<section class="box" id="rsec"><h2>تقرير الإجازات والأذونات</h2>
+<div class="np"><select id="rm" aria-label="فترة التقرير"></select><button type="button" id="xls" class="main" hidden>تنزيل Excel</button><button type="button" id="bk">تنزيل نسخة احتياطية</button><label>استعادة نسخة احتياطية (تستبدل البيانات الحالية)<input type="file" id="rs" accept=".json"></label><p id="rmsg" class="warn" role="alert"></p><small>للحفظ PDF استخدم Export ثم PDF من قائمة الصفحة.</small></div>
+<div id="report"></div></section>
+<details class="box"><summary>أرشيف 2026 والأعوام السابقة</summary><form id="af" novalidate><div id="afields"></div><p id="amsg" class="warn" role="alert"></p><button class="main">حفظ السنة</button></form><div id="alist" class="tw"></div></details>
+<details class="box"><summary>العطلات الرسمية 2027 (قابلة للتعديل)</summary><small>التواريخ الهجرية تقديرية فلكيًا، وقد يرحّل مجلس الوزراء بعض العطلات. أزل العلامة عن أي عطلة لا تنطبق عليك.</small><div id="hols"></div><label>عطلة استثنائية: الاسم<input id="cn"></label><label>التاريخ<input type="date" id="cd" min="2027-01-01" max="2027-12-31"></label><p id="cmsg" class="warn" role="alert"></p><button type="button" id="cadd">إضافة العطلة</button></details>
+</main>
+<nav aria-label="الصفحات"><a href="#home"><span>🏠</span>الرئيسية</a><a href="#leaves"><span>🏖️</span>الإجازات</a><a href="#calendar"><span>📅</span>التقويم</a><a href="#permits"><span>🚗</span>الأذونات</a><a href="#reports"><span>📊</span>التقارير</a></nav>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script>
+const $=id=>document.getElementById(id),KEY='leave2027';
+const T=[['carried','📦 مرحلة','#7a55c7'],['regular','🏖️ اعتيادية','var(--teal)'],['casual','⚡ عارضة','var(--gold)'],['group','👥 جماعية','#3182c4'],['sick','🩺 مرضية','var(--red)']];
+const name=k=>T.find(t=>t[0]===k)[1];
+const H=[['رأس السنة الميلادية','01-01'],['عيد الميلاد المجيد','01-07'],['عيد الشرطة وثورة 25 يناير','01-25'],['عيد الفطر (1)','03-09'],['عيد الفطر (2)','03-10'],['عيد الفطر (3)','03-11'],['عيد تحرير سيناء','04-25'],['عيد العمال','05-01'],['عيد القيامة المجيد','05-02'],['شم النسيم','05-03'],['وقفة عرفات','05-15'],['عيد الأضحى (1)','05-16'],['عيد الأضحى (2)','05-17'],['عيد الأضحى (3)','05-18'],['رأس السنة الهجرية 1449','06-06'],['ثورة 30 يونيو','06-30'],['ثورة 23 يوليو','07-23'],['المولد النبوي الشريف','08-14'],['عيد القوات المسلحة','10-06']].map(h=>({n:h[0],d:'2027-'+h[1],on:true}));
+let S={open:{},min:{},leaves:[],hol:{},theme:'',extras:[],custom:[],arch:{}},editing=null,armed=null,saveOk=true;
+try{Object.assign(S,JSON.parse(localStorage.getItem(KEY))||{})}catch(e){saveOk=false}
+const H0=H.map(h=>({...h}));
+H.forEach((h,i)=>Object.assign(h,S.hol[i]||{}));
+S.custom.forEach(h=>H.push(h));
+let ref=null,ready=false,busy=false,ver=0;
+const pay=x=>Math.round((+x.hours||0)*(+x.rate||0)*100)/100;
+function save(){S.dirty=true;ver++;local();push()}
+function local(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){saveOk=false}if(!saveOk)$('msg').textContent='تنبيه: المتصفح لا يسمح بالحفظ، ستضيع البيانات عند إغلاق الصفحة.'}
+const esc=s=>String(s).replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
+const D=s=>new Date(s+'T00:00:00Z'),iso=d=>d.toISOString().slice(0,10),add=(s,n)=>{const d=D(s);d.setUTCDate(d.getUTCDate()+n);return iso(d)};
+const isWeekend=s=>[5,6].includes(D(s).getUTCDay()),isHol=s=>H.some(h=>h.on&&h.d===s),works=s=>!isWeekend(s)&&!isHol(s);
+function span(a,b){const r={work:[],we:0,hol:0};for(let d=a;d<=b;d=add(d,1)){if(isWeekend(d))r.we++;else if(isHol(d))r.hol++;else r.work.push(d)}return r}
+const today=()=>{const n=new Date();return iso(new Date(Date.UTC(n.getFullYear(),n.getMonth(),n.getDate())))};
+const quarter=s=>Math.floor((+s.slice(5,7)-1)/3)+1;
+const curQ=()=>today()<'2027'?1:today()>'2028'?4:quarter(today());
+function used(type,q,skip){return S.leaves.filter(l=>l.type===type&&l.id!==skip).reduce((t,l)=>t+span(l.start,l.end).work.filter(d=>!q||quarter(d)===q).length,0)}
+function draft(){const a=$('start').value;if(!a||a<'2027-01-01'||a>'2027-12-31')return{err:'اختر تاريخ بداية داخل 2027.'};let b;
+ if($('mode').value==='end'){b=$('end').value;if(!b||b<a||b>'2027-12-31')return{err:'تاريخ النهاية يجب أن يكون بعد البداية وداخل 2027.'}}
+ else{let n=+$('num').value;if(!Number.isInteger(n)||n<1)return{err:'أدخل عدد أيام صحيحًا.'};b=a;for(let d=a;n>0;d=add(d,1)){if(d>'2027-12-31')return{err:'المدة تتجاوز نهاية 2027.'};if(works(d)){n--;b=d}}}
+ const r=span(a,b);return r.work.length?{a,b,r}:{err:'كل الأيام المختارة عطلات، ولا يوجد ما يُخصم.'}}
+function check(x){const t=$('type').value;
+ if(S.leaves.some(l=>l.id!==editing&&l.start<=x.b&&l.end>=x.a))return'هذه الفترة تتداخل مع إجازة مسجلة.';
+ if(t==='sick'){for(const q of new Set(x.r.work.map(quarter))){const left=3-used(t,q,editing),need=x.r.work.filter(d=>quarter(d)===q).length;if(need>left)return`الرصيد المرضي للربع ${q} لا يكفي: المتاح ${left} والمطلوب ${need}.`}}
+ else{const left=(S.open[t]||0)-used(t,0,editing);if(x.r.work.length>left)return`الرصيد غير كافٍ: المتاح ${left} والمطلوب ${x.r.work.length}.`}return''}
+function preview(){const x=draft();$('preview').innerHTML=x.err?'':`من ${x.a} إلى ${x.b}: <b>${x.r.work.length}</b> يوم عمل يُخصم، ${x.r.we} جمعة/سبت، ${x.r.hol} عطلة رسمية.`}
+function render(){
+ const q=curQ();
+ $('cards').innerHTML=T.map(([k,l,c])=>{const sick=k==='sick',total=sick?3:S.open[k]||0,u=used(k,sick?q:0),left=total-u,m=S.min[k]??'',low=m!==''&&left<+m;
+  return`<div class="box bal ${low?'low':''}" style="--c:${c}">${l}${sick?` (الربع ${q})`:''}<b>${left}</b><div class="bar"><i style="width:${total?Math.min(100,u/total*100):0}%"></i></div><small>استُهلك ${u} من ${total}</small>${left<0?'<div class="warn">الرصيد بالسالب</div>':low?'<div class="warn">⚠️ أقل من حد التنبيه</div>':''}${sick?'':`<label>الافتتاحي <input type="number" min="0" data-o="${k}" value="${S.open[k]??''}"></label>`}<label>نبّهني تحت <input type="number" min="0" data-m="${k}" value="${m}"></label></div>`}).join('');
+ const month=today().slice(0,7),mdays=S.leaves.reduce((t,l)=>t+span(l.start,l.end).work.filter(d=>d.startsWith(month)).length,0);
+ $('stats').innerHTML=[['إجازات هذا الشهر',mdays+' يوم'],['مأموريات هذا الشهر',S.extras.filter(x=>x.k==='mission'&&x.date.startsWith(month)).length],['ساعات الإضافي هذا الشهر',S.extras.filter(x=>x.k==='over'&&x.date.startsWith(month)).reduce((t,x)=>t+Number(x.hours),0)],['مقابل الإضافي هذا الشهر',S.extras.filter(x=>x.k==='over'&&x.date.startsWith(month)).reduce((t,x)=>t+pay(x),0).toFixed(2)+' جنيه']].map(s=>`<div class="box"><small>${s[0]}</small><div>${s[1]}</div></div>`).join('');
+ $('list').innerHTML=[...S.leaves].sort((a,b)=>a.start.localeCompare(b.start)).map(l=>{const r=span(l.start,l.end);return`<div class="item"><b>${name(l.type)}</b> ${l.start} ← ${l.end}<br>${r.work.length} يوم عمل، ${r.we} جمعة/سبت، ${r.hol} عطلة<br><small>${esc(l.note)}</small><br><button data-e="${l.id}">تعديل</button> <button data-x="${l.id}">${armed===l.id?'اضغط للتأكيد':'حذف'}</button></div>`}).join('')||'<small>لا توجد إجازات بعد. أدخل رصيدك الافتتاحي ثم سجّل أول إجازة.</small>';
+ cal();report();preview()}
+function reset(){editing=null;$('f').reset();$('ftitle').textContent='تسجيل إجازة';$('cancel').hidden=true;$('msg').textContent='';modeUI()}
+function modeUI(){const e=$('mode').value==='end';$('le').hidden=!e;$('ld').hidden=e;preview()}
+$('type').innerHTML=T.map(t=>`<option value="${t[0]}">${t[1]}</option>`).join('');
+$('f').oninput=()=>{$('msg').textContent='';modeUI()};
+$('f').onsubmit=e=>{e.preventDefault();const x=draft(),note=$('note').value.trim(),err=x.err||(!note&&'اكتب الملاحظات أو سبب الإجازة.')||check(x);if(err){$('msg').textContent=err;return}
+ const l={id:editing||Date.now(),type:$('type').value,start:x.a,end:x.b,note};S.leaves=S.leaves.filter(o=>o.id!==l.id).concat(l);reset();save();render()};
+$('cancel').onclick=reset;
+$('cards').onchange=e=>{const d=e.target.dataset,v=e.target.value;if(d.o)S.open[d.o]=Math.max(0,+v||0);if(d.m)S.min[d.m]=v;save();render()};
+$('list').onclick=e=>{const d=e.target.dataset;
+ if(d.x){const id=+d.x;if(armed===id){S.leaves=S.leaves.filter(l=>l.id!==id);armed=null;if(editing===id)reset();save()}else armed=id;render()}
+ if(d.e){const l=S.leaves.find(l=>l.id===+d.e);editing=l.id;$('type').value=l.type;$('start').value=l.start;$('mode').value='end';$('end').value=l.end;$('note').value=l.note;$('ftitle').textContent='تعديل إجازة';$('cancel').hidden=false;modeUI();$('f').scrollIntoView()}};
+const baseN=H.length-S.custom.length;
+function holRender(){$('hols').innerHTML=H.map((h,i)=>{const w=D(h.d).getUTCDay(),n=esc(h.n);return`<div class="hol"><input type="checkbox" data-i="${i}" ${h.on?'checked':''} aria-label="${n}"><span>${n}</span><input type="date" data-i="${i}" value="${h.d}" min="2027-01-01" max="2027-12-31" aria-label="تاريخ ${n}">${h.orig?`<button type="button" data-back="${i}">إلغاء الترحيل (${h.orig})</button>`:w<4?`<button type="button" data-move="${i}">ترحيل إلى الخميس</button>`:''}${i>=baseN?`<button type="button" data-del="${i}">حذف</button>`:''}</div>`}).join('')}
+function holSave(){H.slice(0,baseN).forEach((h,i)=>S.hol[i]={d:h.d,on:h.on,orig:h.orig||''});S.custom=H.slice(baseN);save();holRender();render();tick()}
+$('hols').onchange=e=>{const t=e.target,h=H[t.dataset.i];if(t.type==='checkbox')h.on=t.checked;else if(t.value){h.d=t.value;h.orig=''}holSave()};
+$('hols').onclick=e=>{const d=e.target.dataset;
+ if(d.move){const h=H[d.move];h.orig=h.d;h.d=add(h.d,4-D(h.d).getUTCDay());holSave()}
+ if(d.back){const h=H[d.back];h.d=h.orig;h.orig='';holSave()}
+ if(d.del){H.splice(+d.del,1);holSave()}};
+$('cadd').onclick=()=>{const n=$('cn').value.trim(),d=$('cd').value;if(!n||d<'2027-01-01'||d>'2027-12-31'){$('cmsg').textContent='اكتب اسم العطلة وتاريخًا داخل 2027.';return}H.push({n,d,on:true});$('cn').value=$('cd').value=$('cmsg').textContent='';holSave()};
+holRender();
+$('calm').innerHTML=Array.from({length:12},(_,i)=>`<option value="${String(i+1).padStart(2,'0')}">${new Intl.DateTimeFormat('ar-EG',{month:'long'}).format(new Date(2027,i,1))} 2027</option>`).join('');
+$('calm').value=today().startsWith('2027')?today().slice(5,7):'01';
+$('calm').onchange=()=>{$('dayinfo').textContent='';cal()};
+function cal(){const p='2027-'+$('calm').value+'-';let out=['سبت','أحد','اثنين','ثلاثاء','أربعاء','خميس','جمعة'].map(x=>`<small>${x}</small>`).join('')+'<span></span>'.repeat((D(p+'01').getUTCDay()+1)%7);
+ for(let d=p+'01';d.startsWith(p);d=add(d,1)){const lv=works(d)&&S.leaves.some(l=>l.start<=d&&l.end>=d);out+=`<button type="button" data-d="${d}" class="${isHol(d)?'hd':isWeekend(d)?'we':lv?'lv':''}">${+d.slice(8)}${S.extras.some(x=>x.date===d)?'•':''}</button>`}
+ $('cal').innerHTML=out}
+$('cal').onclick=e=>{const d=e.target.dataset.d;if(!d)return;const a=[...H.filter(h=>h.on&&h.d===d).map(h=>h.n),...(works(d)?S.leaves.filter(l=>l.start<=d&&l.end>=d).map(l=>name(l.type)+': '+l.note):[]),...S.extras.filter(x=>x.date===d).map(x=>X[x.k][0])];$('dayinfo').textContent=d+' — '+(a.join('، ')||(isWeekend(d)?'عطلة أسبوعية':'يوم عمل'))};
+$('theme').onclick=()=>{const r=document.documentElement,dark=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.dataset.theme=S.theme=dark?'light':'dark';save()};
+if(S.theme)document.documentElement.dataset.theme=S.theme;
+let day=today();
+function tick(){const n=new Date(),f=(o,l='ar-EG-u-nu-latn')=>new Intl.DateTimeFormat(l,o).format(n);
+ $('clock').textContent=f({hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false},'en-GB');
+ $('greg').textContent=f({weekday:'long',day:'numeric',month:'long',year:'numeric'});
+ $('hijri').textContent=f({day:'numeric',month:'long',year:'numeric'},'ar-SA-u-ca-islamic-umalqura-nu-latn');
+ const t=today(),h=H.filter(h=>h.on&&h.d>=t).sort((a,b)=>a.d.localeCompare(b.d))[0];
+ if(!h){$('hname').textContent='لا توجد عطلات متبقية في 2027';$('count').textContent=''}
+ else{$('hname').textContent=`العطلة القادمة: ${h.n} (${h.d})`;const [y,m,d]=h.d.split('-').map(Number),s=Math.floor((new Date(y,m-1,d)-n)/1000);
+  $('count').textContent=s<=0?'اليوم 🎉':`${Math.floor(s/86400)} يوم ${Math.floor(s/3600)%24} ساعة ${Math.floor(s/60)%60} دقيقة ${s%60} ثانية`}
+ if(t!==day){day=t;render()}}
+const X={mission:['🚗 مأمورية',[['date','التاريخ','date'],['dest','الوجهة','text'],['goal','الغرض','text']]],over:['⏱️ عمل إضافي',[['date','التاريخ','date'],['hours','عدد الساعات','number'],['desc','وصف العمل','text'],['rate','سعر الساعة (جنيه)','number']]],permit:['🚪 تصريح خروج',[['date','التاريخ','date'],['out','وقت الخروج','time'],['back','وقت العودة','time'],['why','السبب','text']]]};
+let xedit=null,xarmed=null;
+function lock(){const f=$('xf').elements;if(!f.hours)return;const h=!!f.date.value&&!works(f.date.value);if(h)f.hours.value=8;else if(f.hours.readOnly)f.hours.value='';f.hours.readOnly=h;$('xmsg').textContent=h?'يوم عطلة: تُحتسب 8 ساعات تلقائيًا.':''}
+$('xf').oninput=e=>{if(e.target.name==='date')lock()};
+function xform(v={}){queueMicrotask(lock);if(v.rate==null)v={...v,rate:[...S.extras].reverse().find(x=>x.rate)?.rate};$('xfields').innerHTML=[...X[$('xk').value][1],['notes','ملاحظات','text']].map(([id,l,t])=>`<label>${l}<input name="${id}" type="${t}" value="${esc(v[id]??'')}" ${t==='date'?'min="2027-01-01" max="2027-12-31"':''} ${t==='number'?(id==='rate'?'min="0" step="0.01"':'min="0.5" max="24" step="0.5"'):''}></label>`).join('')}
+function xrender(){$('xlist').innerHTML=[...S.extras].sort((a,b)=>a.date.localeCompare(b.date)).map(x=>`<div class="item"><b>${X[x.k][0]}</b><br>${X[x.k][1].map(f=>f[1]+': '+esc(x[f[0]]??'—')).join('<br>')}${x.k==='over'?'<br><b>المقابل: '+pay(x)+' جنيه</b>':''}${x.notes?'<br><small>'+esc(x.notes)+'</small>':''}<br><button data-e="${x.id}">تعديل</button> <button data-x="${x.id}">${xarmed===x.id?'اضغط للتأكيد':'حذف'}</button></div>`).join('')||'<small>لا توجد سجلات بعد.</small>'}
+function xreset(){xedit=null;$('xcancel').hidden=true;$('xmsg').textContent='';xform()}
+$('xk').innerHTML=Object.entries(X).map(([k,v])=>`<option value="${k}">${v[0]}</option>`).join('');
+$('xk').onchange=()=>{$('xmsg').textContent='';xform()};
+$('xcancel').onclick=xreset;
+$('xf').onsubmit=e=>{e.preventDefault();const k=$('xk').value,v=Object.fromEntries(new FormData($('xf')));
+ if(k==='over'&&v.date&&!works(v.date))v.hours=8;
+ const miss=X[k][1].find(f=>!String(v[f[0]]).trim());
+ const err=miss?'أكمل حقل: '+miss[1]:v.date<'2027-01-01'||v.date>'2027-12-31'?'التاريخ يجب أن يكون داخل 2027.':k==='over'&&!(+v.hours>0&&+v.hours<=24)?'عدد الساعات يجب أن يكون بين 0 و24.':k==='over'&&!(+v.rate>0)?'أدخل سعر ساعة أكبر من صفر.':k==='permit'&&v.back<=v.out?'وقت العودة يجب أن يكون بعد وقت الخروج.':'';
+ if(err){$('xmsg').textContent=err;return}
+ const id=xedit||Date.now();S.extras=S.extras.filter(x=>x.id!==id).concat({...v,k,id});xreset();save();if(!saveOk)$('xmsg').textContent='تعذر الحفظ في المتصفح.';xrender();render()};
+$('xlist').onclick=e=>{const d=e.target.dataset;
+ if(d.x){const id=+d.x;if(xarmed===id){S.extras=S.extras.filter(x=>x.id!==id);xarmed=null;if(xedit===id)xreset();save()}else xarmed=id;xrender();render()}
+ if(d.e){const x=S.extras.find(x=>x.id===+d.e);xedit=x.id;$('xk').value=x.k;xform(x);$('xcancel').hidden=false;$('xf').scrollIntoView()}};
+const AF=[['year','السنة'],...T.map(t=>[t[0],t[1]+' (أيام)']),['missions','المأموريات'],['hours','ساعات الإضافي'],['notes','ملاحظات']];
+const table=(h,r)=>r.length?`<div class="tw"><table><tr>${h.map(c=>`<th>${c}</th>`).join('')}</tr>${r.map(x=>`<tr>${x.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</table></div>`:'<small>لا توجد بيانات.</small>';
+function data(){const p='2027-'+$('rm').value;
+ const leaves=[...S.leaves].sort((a,b)=>a.start.localeCompare(b.start)).map(l=>[name(l.type),l.start,l.end,span(l.start,l.end).work.filter(d=>d.startsWith(p)).length,l.note]).filter(r=>r[3]);
+ const extras=[...S.extras].filter(x=>x.date.startsWith(p)).sort((a,b)=>a.date.localeCompare(b.date)).map(x=>[X[x.k][0],x.date,X[x.k][1].slice(1).map(f=>f[1]+': '+(x[f[0]]??'—')).join('، '),x.notes||'',x.k==='over'?pay(x):'']);
+ const bal=T.flatMap(([k,l])=>k==='sick'?[1,2,3,4].map(q=>[l+' ربع '+q,3,used(k,q),3-used(k,q)]):[[l,S.open[k]||0,used(k),(S.open[k]||0)-used(k)]]);
+ const arch=Object.keys(S.arch).sort().reverse().map(y=>AF.map(f=>S.arch[y][f[0]]??''));
+ return[['الإجازات',['النوع','من','إلى','أيام العمل','السبب'],leaves],['الأذونات',['النوع','التاريخ','التفاصيل','ملاحظات','المقابل (جنيه)'],extras],['أرصدة 2027',['النوع','الرصيد','المستهلك','المتبقي'],bal],['الأرشيف',AF.map(f=>f[1]),arch]]}
+function report(){const d=data();$('report').innerHTML=`<p>إجمالي أيام الإجازة في الفترة: <b>${d[0][2].reduce((t,r)=>t+r[3],0)}</b></p><p>إجمالي مقابل العمل الإضافي: <b>${d[1][2].reduce((t,r)=>t+(+r[4]||0),0).toFixed(2)}</b> جنيه</p>`+d.slice(0,3).map(([n,h,r])=>`<h3>${n}</h3>${table(h,r)}`).join('');
+ $('alist').innerHTML=table(d[3][1],d[3][2])}
+$('rm').innerHTML='<option value="">تقرير سنوي 2027</option>'+[...$('calm').options].map(o=>`<option value="${o.value}">${o.text}</option>`).join('');
+$('rm').onchange=report;
+$('afields').innerHTML=AF.map(([k,l])=>`<label>${l}<input name="${k}" ${k==='notes'?'type="text"':`type="number" min="0" step="${k==='hours'?'0.5':'1'}"`}></label>`).join('');
+$('af').elements.year.onchange=e=>{const a=S.arch[e.target.value];if(a)AF.forEach(([k])=>$('af').elements[k].value=a[k]??'')};
+$('af').onsubmit=e=>{e.preventDefault();const v=Object.fromEntries(new FormData($('af'))),y=+v.year;
+ if(!(y>=2000&&y<=2026)){$('amsg').textContent='اكتب سنة بين 2000 و2026.';return}
+ S.arch[y]=v;save();$('af').reset();$('amsg').textContent=saveOk?'':'تعذر الحفظ في المتصفح.';report()};
+let dl=null;
+window.claude?.use('downloads').then(d=>{dl=d;$('xls').hidden=!d||!window.XLSX});
+$('xls').onclick=async()=>{const wb=XLSX.utils.book_new();wb.Workbook={Views:[{RTL:true}]};
+ data().forEach(([n,h,r])=>{const ws=XLSX.utils.aoa_to_sheet([h,...r]);ws['!cols']=h.map(()=>({wch:18}));XLSX.utils.book_append_sheet(wb,ws,n)});
+ try{await dl.save({filename:`leave-report-2027${$('rm').value?'-'+$('rm').value:''}.xlsx`,data:new Blob([XLSX.write(wb,{type:'array',bookType:'xlsx'})])});$('rmsg').textContent=''}catch(e){$('rmsg').textContent='لم يتم تنزيل الملف. حاول مرة أخرى.'}};
+xform();xrender();
+const KEYS=['open','min','leaves','hol','extras','custom','arch'];
+const say=t=>$('sync').textContent=t;
+const hasData=()=>KEYS.some(k=>Object.keys(S[k]).length);
+async function push(){if(!ready||busy||!S.dirty)return;busy=true;const v=ver,old=S.base,ts=Date.now();S.base=ts;say('جارٍ الحفظ…');
+ try{await ref.set({ts,json:JSON.stringify(Object.fromEntries(KEYS.map(k=>[k,S[k]])))});if(v===ver)S.dirty=false;local();say('☁️ متزامن');busy=false;push()}
+ catch(e){S.base=old;busy=false;say('⚠️ تعذرت المزامنة، البيانات محفوظة على الجهاز')}}
+function apply(r){if(S.dirty&&hasData())try{localStorage.setItem(KEY+'-backup',JSON.stringify(S))}catch(e){}
+ Object.assign(S,JSON.parse(r.json));S.base=r.ts;S.dirty=false;
+ H.length=0;H0.forEach((h,i)=>H.push({...h,...S.hol[i]}));S.custom.forEach(h=>H.push(h));
+ local();holRender();xrender();render();tick()}
+(async()=>{try{const db=await window.claude?.use('db'),user=await window.claude?.use('user');if(!db||!user)return;
+ ref=db.doc('data/users/'+await user.id()+'/state');say('جارٍ الاتصال…');
+ ref.onSnapshot(snap=>{if(snap.metadata?.fromCache)return;ready=true;
+  if(snap.exists&&snap.data().ts!==S.base){if(!busy)apply(snap.data())}else if(!snap.exists&&hasData())S.dirty=true;
+  say('☁️ متزامن');push()},()=>say('⚠️ تعذرت المزامنة'))}catch(e){say('⚠️ تعذرت المزامنة')}})();
+const pages=[...document.querySelector('main').children].slice(1),TAB=['home','home','home','calendar','leaves','leaves','permits','reports','reports','calendar'];
+function show(){const t=TAB.includes(location.hash.slice(1))?location.hash.slice(1):'home';pages.forEach((el,i)=>el.hidden=TAB[i]!==t);document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+t?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));scrollTo(0,0)}
+addEventListener('hashchange',show);show();
+if(!window.claude){dl={save:async({filename,data})=>{const a=document.createElement('a');a.href=URL.createObjectURL(data);a.download=filename;a.click()}};$('xls').hidden=!window.XLSX}
+$('bk').onclick=async()=>{try{if(!dl)throw 0;await dl.save({filename:'leave-backup.json',data:new Blob([JSON.stringify(S)])});$('rmsg').textContent=''}catch(e){$('rmsg').textContent='لم يتم تنزيل النسخة. حاول مرة أخرى.'}};
+$('rs').onchange=async e=>{try{const o=JSON.parse(await e.target.files[0].text());if(!Array.isArray(o.leaves)||!Array.isArray(o.extras))throw 0;
+ apply({ts:S.base,json:JSON.stringify(Object.fromEntries(KEYS.filter(k=>o[k]).map(k=>[k,o[k]])))});save();$('rmsg').textContent='تمت استعادة البيانات.'}catch(x){$('rmsg').textContent='الملف ليس نسخة احتياطية صالحة.'}e.target.value=''};
+render();tick();setInterval(tick,1000);
+</script>
+<script>navigator.serviceWorker?.register('sw.js').catch(()=>{})</script>
+</body>
+</html>
